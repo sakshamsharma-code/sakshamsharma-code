@@ -98,9 +98,3 @@ At Celebal, I worked with Python, SQL, PySpark, Databricks and Delta Lake. At Xo
 [View my live contribution activity →](https://github.com/sakshamsharma-code)
 
 <!-- Add verified coding profile links and portfolio URL when ready. -->
-
-## Let's connect
-
-I'm interested in data platforms, applied AI and meaningful engineering collaborations.
-
-**[LinkedIn](https://www.linkedin.com/in/sakshamsharma2111)** · **[GitHub](https://github.com/sakshamsharma-code)**
