@@ -6,7 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sakshamsharma2111"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://saksham-sharma-portfolio-taupe.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit_Website-228B22?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/sakshamsharma2111"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://github.com/sakshamsharma-code?tab=repositories"><img alt="GitHub projects" src="https://img.shields.io/badge/GitHub-Projects-21324A?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
