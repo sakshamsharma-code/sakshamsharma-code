@@ -28,11 +28,11 @@ I enjoy turning raw data into meaningful insights, building reliable data pipeli
 | **Cloud & Analytics** | Microsoft Azure · Power BI · Oracle Cloud Infrastructure |
 | **AI & Machine Learning** | Scikit-learn · TensorFlow · Keras · Pandas · NumPy · Gemini API · Ollama |
 | **Software Development** | Next.js · React · JavaScript · Tailwind CSS · Flask · Streamlit · REST APIs |
-| **Databases & Tools** | PostgreSQL · MySQL · MongoDB · Git · GitHub · VS Code |
+| **Databases & Tools** | MySQL · Git · GitHub · VS Code |
 | **Computer Science** | C++ · Java · DSA · OOP · DBMS |
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,azure,postgres,mongodb,cpp,java,js,react,nextjs,tailwind,flask,tensorflow,sklearn,git,github,vscode&perline=9" alt="Technology icons">
+  <img src="https://skillicons.dev/icons?i=python,mysql,azure,cpp,java,tensorflow,sklearn,flask,html,js,react,nextjs,tailwind,git,github,vscode&perline=8" alt="Technology icons">
 </p>
 
 ## Selected projects
